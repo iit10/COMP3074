@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Today" android:textStyle="bold" android:textSize="22sp"/>
+
+        <TextView
+            android:id="@+id/tvCalorieSummary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Calories In 1820 / Out 2300" android:paddingTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvActivity"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Steps: 6457 | Workouts: 1" android:paddingTop="4dp"/>
+
+        <View
+            android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#DDDDDD" android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Quick Actions" android:textStyle="bold" android:textSize="18sp"
+            android:paddingTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnLogMeal" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Log Meal (Manual)"/>
+
+        <Button
+            android:id="@+id/btnScanLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Scan Label (OCR)"/>
+
+        <Button
+            android:id="@+id/btnViewProgress" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="View Progress"/>
+
+        <Button
+            android:id="@+id/btnGarmin" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Garmin Integration"/>
+    </LinearLayout>
+</ScrollView>

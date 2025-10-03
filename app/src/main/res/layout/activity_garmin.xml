@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView android:text="Garmin Integration (placeholder)" android:textStyle="bold"
+        android:textSize="20sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <Switch android:id="@+id/swSync" android:text="Sync with Garmin"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:checked="false"/>
+
+    <TextView android:text="Recent Workouts" android:textStyle="bold"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="• Run — 30 min — 247 kcal"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="• Walk — 45 min — 180 kcal"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="• Strength — 25 min — 160 kcal"/>
+
+    <TextView android:text="HR Summary: 62–151 bpm (placeholder)"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>

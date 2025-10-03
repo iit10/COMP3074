@@ -1,0 +1,22 @@
+﻿# Gradle / Build outputs
+.gradle/
+**/build/
+.cxx/
+externalNativeBuild/
+captures/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Local configs
+local.properties
+
+# Artifacts
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Google services (keep out of public repos if present)
+google-services.json
